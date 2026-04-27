@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso Clínico: Hepatopatia Crônica - Paciente T.B.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .slide-transition {
+            transition: opacity 0.3s ease-in-out;
+        }
+        /* Custom scrollbar for timeline */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: #cbd5e1;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background-color: transparent;
+        }
+    </style>
+</head>
+<body class="h-screen flex flex-col bg-gray-100 overflow-hidden">
+
+    <!-- Navbar -->
+    <nav class="bg-teal-700 text-white shadow-lg shrink-0 z-50">
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <i class="fa-solid fa-file-medical text-2xl"></i>
+                    <span class="font-bold text-lg tracking-tight">Farmácia Clínica: Caso T.B.</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="bg-red-500 text-white text-xs font-bold px-2 py-1 rounded shadow">Classe C</span>
+                    <span class="bg-yellow-500 text-white text-xs font-bold px-2 py-1 rounded shadow">Risco Elevado</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area (Dashboard Layout) -->
+    <main class="flex-grow max-w-[1600px] mx-auto w-full p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6 min-h-0">
+        
+        <!-- ================= TIMELINE VIEW (Left Column) ================= -->
+        <div class="lg:col-span-4 xl:col-span-3 bg-white rounded-xl shadow-md p-5 flex flex-col min-h-0 border border-gray-200">
+            <h2 class="text-lg font-bold text-gray-800 mb-4 border-b pb-3 shrink-0">
+                <i class="fa-solid fa-clock-rotate-left text-teal-600 mr-2"></i>Linha do Tempo
+            </h2>
+            
+            <!-- Scrollable Timeline -->
+            <div class="overflow-y-auto pr-2 custom-scrollbar flex-grow">
+                <div class="relative border-l-4 border-teal-200 ml-3 space-y-8 pb-4">
+                    
+                    <!-- Item 1 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-teal-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-teal-600 uppercase tracking-wide">06/04 - Admissão</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Pronto Socorro Misto</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Icterícia intensa, febre. Relato de confusão mental. Suspensão de <span class="font-semibold text-red-600">Pregabalina e Trazodona</span>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-blue-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">07/04 - Infecção</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Bacteremia diagnosticada</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Hemocultura positiva para <em>Streptococcus pyogenes</em>. Início de Ceftriaxona e Metronidazol.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-indigo-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-indigo-600 uppercase tracking-wide">08/04 - Investigação</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Transferência e Cirurgia Geral</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Ecografia revela sinais de doença hepática crônica. Cirurgia Geral solicita Ressonância Magnética.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-cyan-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-cyan-600 uppercase tracking-wide">09/04 - Imagem</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Tomografia Computadorizada</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Sinais de inflamação adjacente ao pâncreas. Ausência de pedras na vesícula visíveis.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-yellow-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-yellow-600 uppercase tracking-wide">10/04 - Resultados e Edema</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Achados Imagiológicos e Sinais</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Tomografia revela lesões císticas no pâncreas e líquido no abdômen. Registro inicial de inchaço nos membros inferiores.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-red-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-red-600 uppercase tracking-wide">11/04 - Coagulopatia</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Agravamento Laboratorial</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Aumento da Razão Normalizada Internacional para 2,4. Pressão arterial limítrofe justifica suspensão dos medicamentos para a pressão.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-pink-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-pink-600 uppercase tracking-wide">12/04 - Suporte Clínico</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Adequação Nutricional</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Baixa aceitação da dieta devido ao tamanho das porções. Solicitada interconsulta com Nutrição para mitigar a baixa de proteínas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 8 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-indigo-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-indigo-600 uppercase tracking-wide">13/04 - Imagiologia</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Ressonância Magnética</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Paciente encaminhado para exame externo. A ressonância descartou cálculos biliares e confirmou circulação colateral.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 9 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-teal-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-teal-600 uppercase tracking-wide">14/04 - Acompanhamento</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Evolução Clínica e Laboratorial</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Inchaço agrava progressivamente. Função renal recupera temporariamente e pigmentos biliares em queda no sangue.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 10 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-red-600 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-red-600 uppercase tracking-wide">15/04 - Suporte Clínico</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Instabilidade e Coagulopatia</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Registro de pressão arterial baixa. Iniciada hidratação na veia. Prescrição de Vitamina K devido ao risco de hemorragia.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 11 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-purple-700 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-purple-700 uppercase tracking-wide">16/04 - Decisão Médica</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Avaliação Pré-Anestésica</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Risco anestésico muito elevado. Remoção da vesícula formalmente contraindicada pela Cirurgia Geral. Solicitados marcadores tumorais.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 12 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-orange-600 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-orange-600 uppercase tracking-wide">17/04 - Função Renal</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Agravamento e Ajuste Diurético</h3>
+                            <p class="text-gray-600 mt-1 text-xs">A creatinina sobe para 1,4 e o potássio aumenta. Aumento de peso acentuado. Diurético alterado para injeção na veia.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 13 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-orange-400 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-orange-500 uppercase tracking-wide">18/04 - Suporte Clínico</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Suspensão de Diuréticos e Ganho de Peso</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Os diuréticos são suspensos temporariamente devido ao sofrimento dos rins. Risco hemorrágico impede a drenagem de líquido abdominal.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 14 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-blue-600 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-blue-600 uppercase tracking-wide">19/04 a 21/04 - Decisões e Exames</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Exames Imunológicos e Fim dos Antibióticos</h3>
+                            <p class="text-gray-600 mt-1 text-xs">O Fator Antinuclear revela-se negativo. Concluídos os 14 dias de antibióticos. A Cirurgia Geral rejeita formalmente a drenagem do líquido devido à coagulação alterada.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 15 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-teal-600 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-teal-600 uppercase tracking-wide">22/04 - Ajustes Finais</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Recuperação Renal e Alta Cirúrgica</h3>
+                            <p class="text-gray-600 mt-1 text-xs">A função renal recupera (creatinina de 1,1). Diuréticos orais retomados e Albumina na veia suspensa. A Cirurgia Geral concede alta da especialidade sem realizar a drenagem.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 16 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-emerald-500 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-emerald-600 uppercase tracking-wide">23/04 - Intervenção e Prescrição</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Aprovação do Parecer Técnico</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Parecer farmacêutico aprovado na prescrição (Ácido Ursodesoxicólico 300 mg) para proteção das células do fígado. Consolidada restrição rigorosa de líquidos a 1 litro por dia.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 17 -->
+                    <div class="relative group">
+                        <div class="absolute -left-[22px] mt-1 h-4 w-4 rounded-full border-4 border-white bg-gray-800 shadow transition-transform group-hover:scale-125"></div>
+                        <div class="pl-4">
+                            <span class="text-xs font-bold text-gray-800 uppercase tracking-wide">24/04 - Desfecho e Limitação</span>
+                            <h3 class="text-sm font-bold text-gray-800 mt-1">Recusa de Punção Venosa e Alta</h3>
+                            <p class="text-gray-600 mt-1 text-xs">Face aos múltiplos hematomas e à dificuldade técnica extrema, o paciente recusa formalmente novas tentativas de acesso na veia. Terapêutica mantida exclusivamente por via oral e plano de transição para ambulatório consolidado.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PRESENTATION VIEW (Right Column) ================= -->
+        <div class="lg:col-span-8 xl:col-span-9 flex flex-col min-h-0 space-y-4">
+            
+            <!-- Slide Display Area -->
+            <div class="bg-white rounded-xl shadow-xl border border-gray-200 flex-grow flex flex-col relative overflow-hidden">
+                
+                <!-- Slide Header -->
+                <div class="bg-teal-700 text-white p-5 shrink-0 flex justify-between items-center">
+                    <h2 id="slide-title" class="text-xl md:text-2xl font-bold tracking-tight">Carregando...</h2>
+                    <i class="fa-solid fa-chalkboard-user text-2xl opacity-80"></i>
+                </div>
+                
+                <!-- Slide Body -->
+                <div class="p-8 md:p-12 flex-grow overflow-y-auto custom-scrollbar text-gray-800 text-lg md:text-xl leading-relaxed flex flex-col justify-center bg-white relative">
+                    <div id="slide-content" class="slide-transition">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+                
+                <!-- Progress Bar -->
+                <div class="w-full bg-gray-100 h-1.5 shrink-0">
+                    <div id="slide-progress" class="bg-teal-500 h-1.5 transition-all duration-300" style="width: 10%"></div>
+                </div>
+                
+                <!-- Slide Counter -->
+                <div class="absolute bottom-4 right-4 text-gray-500 font-bold text-sm bg-white/90 shadow px-3 py-1 rounded-full border border-gray-200 backdrop-blur-sm">
+                    <i class="fa-regular fa-clone mr-1"></i> <span id="slide-counter">1</span> / 10
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="flex justify-between items-center bg-white p-4 rounded-xl shadow-md border border-gray-200 shrink-0">
+                <button onclick="prevSlide()" class="flex items-center px-6 py-3 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-lg transition-colors font-bold shadow-sm">
+                    <i class="fa-solid fa-arrow-left mr-2"></i> Anterior
+                </button>
+                <div class="text-sm text-gray-500 font-medium hidden md:flex items-center">
+                    <i class="fa-regular fa-keyboard text-xl mr-2"></i> 
+                    <span>Navegue usando as setas do teclado</span>
+                </div>
+                <button onclick="nextSlide()" class="flex items-center px-6 py-3 bg-teal-600 hover:bg-teal-700 text-white rounded-lg transition-colors font-bold shadow-sm">
+                    Próximo <i class="fa-solid fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+            
+        </div>
+
+    </main>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Slides Data
+        const slides = [
+            {
+                title: "1. Identificação e Suporte Social",
+                content: `
+                    <ul class="space-y-5 list-disc pl-6 marker:text-teal-500">
+                        <li><strong>Iniciais do Paciente:</strong> T.B., 68 anos, sexo masculino.</li>
+                        <li><strong>Naturalidade:</strong> Município do interior de Minas Gerais.</li>
+                        <li><strong>Ocupação:</strong> Trabalhador autônomo.</li>
+                        <li><strong>Suporte Social:</strong> Casado, reside com a esposa, 2 filhas e netas. Acompanhado no hospital pela esposa, principal cuidadora.</li>
+                        <li><strong>Avaliação Funcional:</strong> Independente para atividades básicas e instrumentais da vida diária antes da admissão.</li>
+                    </ul>
+                `
+            },
+            {
+                title: "2. História Clínica (Pregressa e Atual)",
+                content: `
+                    <ul class="space-y-4 list-disc pl-6 marker:text-teal-500">
+                        <li><strong>História Patológica Pregressa:</strong>
+                            <ul class="ml-6 mt-3 space-y-2 list-[circle] text-gray-600">
+                                <li>Hipertensão Arterial Sistêmica</li>
+                                <li>Linfoma Não-Hodgkin (tratado há 14 anos)</li>
+                                <li>Câncer de pele ressecado</li>
+                                <li>Esteatose Hepática evoluindo para Cirrose</li>
+                            </ul>
+                        </li>
+                        <li><strong>História da Moléstia Atual:</strong> Quadro de febre há 15 dias antes da internação, icterícia intensa, urina escurecida e fezes esbranquiçadas.</li>
+                        <li><strong>Achado Crítico:</strong> Relato de quadro de confusão mental aguda e perda de coordenação 5 dias antes da admissão.</li>
+                    </ul>
+                `
+            },
+            {
+                title: "3. Diagnósticos Firmados e Hipóteses",
+                content: `
+                    <div class="bg-red-50 border-l-4 border-red-500 p-5 mb-6 rounded-r-lg">
+                        <p class="font-bold text-red-800 text-xl">Hepatopatia Crônica Grave</p>
+                        <p class="text-red-700 mt-1">Cirrose Hepática na Classe C do Escore de Child-Pugh (11 a 12 pontos). Risco Anestésico de Grau 3 na Avaliação Pré-Anestésica.</p>
+                    </div>
+                    <ul class="space-y-4 list-disc pl-6 marker:text-teal-500">
+                        <li><strong>Marco Imagiológico:</strong> A Ressonância Magnética dos Canais Biliares descarta obstrução biliar, confirmando Hipertensão Portal.</li>
+                        <li><strong>Complicações:</strong> Acumulação de líquido abdominal e Inchaço de Membros Inferiores grave (4+/4+ cruzes).</li>
+                        <li><strong>Foco Infeccioso:</strong> Infecção no sangue pela bactéria <em>Streptococcus pyogenes</em>.</li>
+                        <li><strong>Hipóteses Secundárias:</strong> Suspeita de tumor no pâncreas e Colangite Biliar Primária (Fator Antinuclear demonstrou-se <strong class="text-teal-700">negativo em 20 de abril</strong>).</li>
+                    </ul>
+                `
+            },
+            {
+                title: "4. Anamnese Farmacológica e Segurança",
+                content: `
+                    <ul class="space-y-5 list-disc pl-6 marker:text-teal-500">
+                        <li><strong>Uso Domiciliar Crônico:</strong> 
+                            <ul class="ml-6 mt-3 text-gray-600 list-[circle] space-y-2">
+                                <li>Losartana (50 mg) e Hidroclorotiazida (25 mg) - <span class="text-red-600 font-semibold">Suspensos devido a pressão arterial instável</span></li>
+                            </ul>
+                        </li>
+                        <li><strong>Uso Domiciliar Recente:</strong> Ciprofloxacino.</li>
+                        <li><strong>Medicamentos Potencialmente Inapropriados:</strong> 
+                            <div class="mt-4 p-4 bg-orange-50 text-orange-800 rounded-lg border border-orange-200 font-bold flex items-center">
+                                <i class="fa-solid fa-triangle-exclamation text-2xl mr-3"></i> Trazodona e Pregabalina
+                            </div>
+                        </li>
+                    </ul>
+                `
+            },
+            {
+                title: "5. Complexidade e Aspectos Biofarmacêuticos",
+                content: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 h-full items-stretch">
+                        <div class="bg-blue-50 p-8 rounded-xl border border-blue-100 flex flex-col justify-center">
+                            <h3 class="font-bold text-blue-800 mb-3 text-xl"><i class="fa-solid fa-droplet mr-2"></i>Baixa de Proteínas Grave</h3>
+                            <p class="text-4xl font-black text-blue-600 mb-3">2,1 <span class="text-lg font-normal text-blue-500">mg/dL</span></p>
+                            <p class="text-base text-gray-700">Aumenta criticamente a fração livre de fármacos com alta taxa de ligação às proteínas no sangue.</p>
+                        </div>
+                        <div class="bg-purple-50 p-8 rounded-xl border border-purple-100 flex flex-col justify-center">
+                            <h3 class="font-bold text-purple-800 mb-3 text-xl"><i class="fa-solid fa-liver mr-2"></i>Disfunção Hepática</h3>
+                            <p class="text-gray-700 text-base">Comprometimento grave das reações de metabolização de <span class="font-bold text-purple-900">fase 1 e fase 2</span>, reduzindo a depuração e aumentando o tempo de presença dos fármacos no corpo.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "6. Problema Relacionado ao Medicamento 1",
+                content: `
+                    <div class="space-y-6">
+                        <div class="flex items-start bg-gray-50 p-4 rounded-lg border border-gray-100">
+                            <div class="bg-red-100 p-3 rounded-lg text-red-600 mr-4 mt-1"><i class="fa-solid fa-brain text-2xl"></i></div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 text-xl">Problema de Segurança</h3>
+                                <p class="text-gray-600 mt-1">Reação Adversa ao Medicamento (Confusão Mental Aguda e Perda de Coordenação na admissão).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-gray-50 p-4 rounded-lg border border-gray-100">
+                            <div class="bg-orange-100 p-3 rounded-lg text-orange-600 mr-4 mt-1"><i class="fa-solid fa-link text-2xl"></i></div>
+                            <div>
+                                <h3 class="font-bold text-gray-800 text-xl">Causalidade</h3>
+                                <p class="text-gray-600 mt-1">Intoxicação por acumulação de Trazodona e Pregabalina.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start bg-teal-50 p-4 rounded-lg border border-teal-100">
+                            <div class="bg-teal-200 p-3 rounded-lg text-teal-700 mr-4 mt-1"><i class="fa-solid fa-check text-2xl"></i></div>
+                            <div>
+                                <h3 class="font-bold text-teal-900 text-xl">Intervenção Farmacêutica</h3>
+                                <p class="text-teal-800 mt-1">Suspensão definitiva das medicações psiquiátricas, com reversão total do quadro de confusão em 48 horas.</p>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "7. Problema Relacionado ao Medicamento 2",
+                content: `
+                    <ul class="space-y-5 list-disc pl-6 marker:text-teal-500">
+                        <li><strong>Problema de Efetividade Terapêutica:</strong> Inefetividade dos diuréticos orais para controle do inchaço, exigindo ajustamentos contínuos face à instabilidade renal.</li>
+                        <li><strong>Motivo Fisiopatológico:</strong> Edema da parede do intestino reduzindo a absorção e a disponibilidade dos medicamentos.</li>
+                        <li><strong>Conduta Farmacêutica Sugerida:</strong>
+                            <div class="mt-4 p-5 bg-blue-50 border border-blue-200 rounded-xl shadow-sm">
+                                <p class="font-bold text-blue-900 text-xl mb-2"><i class="fa-solid fa-arrows-rotate mr-2 text-blue-600"></i>Gestão Dinâmica da Terapêutica</p>
+                                <p class="text-base text-blue-800">O manejo exigiu o escalonamento da Furosemida para EV associada a Albumina Humana. Em 22 de abril, com a recuperação da creatinina (1,1 mg/dL), a equipe reiniciou os diuréticos orais e suspendeu a Albumina, embora o peso tenha atingido os <span class="font-bold text-blue-900">96,4 kg</span>.</p>
+                            </div>
+                        </li>
+                    </ul>
+                `
+            },
+            {
+                title: "8. Problema Relacionado ao Medicamento 3",
+                content: `
+                    <div class="bg-white border-2 border-teal-100 rounded-2xl p-8 shadow-md">
+                        <div class="flex items-center mb-6 border-b border-teal-50 pb-4">
+                            <div class="bg-teal-100 p-4 rounded-full mr-5">
+                                <i class="fa-solid fa-file-signature text-4xl text-teal-700"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-800">Parecer Técnico Farmacêutico</h3>
+                                <p class="text-teal-600 font-medium">Aprovação de Medicamento Não Padronizado</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-4 text-gray-700 text-lg">
+                            <li class="flex items-start"><i class="fa-solid fa-pills text-teal-500 mt-1 mr-3"></i> <span><strong class="text-gray-900">Fármaco e Posologia:</strong> Ácido Ursodesoxicólico (300 mg a cada 12 horas, instituído em 23 de abril).</span></li>
+                            <li class="flex items-start"><i class="fa-solid fa-notes-medical text-teal-500 mt-1 mr-3"></i> <span><strong class="text-gray-900">Justificativa Clínica:</strong> Após a Ressonância Magnética descartar pedra no canal, confirmou-se a necessidade premente de proteção das células do fígado e manejo ativo da retenção de bile.</span></li>
+                            <li class="flex items-center mt-6 bg-green-50 p-3 rounded-lg border border-green-200 w-fit"><strong class="text-gray-900 mr-3">Estado:</strong> <span class="bg-green-600 text-white px-3 py-1.5 rounded text-sm font-bold tracking-wide uppercase shadow-sm">Deferido e Consolidado na Prescrição</span></li>
+                        </ul>
+                    </div>
+                `
+            },
+            {
+                title: "9. Monitorização de Efetividade e Segurança",
+                content: `
+                    <div class="space-y-8">
+                        <div>
+                            <h3 class="font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2 flex items-center"><i class="fa-solid fa-vial text-teal-600 mr-3"></i>Vigilância Clínica e Laboratorial</h3>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="bg-blue-50 text-blue-800 px-4 py-2 rounded-lg border border-blue-200 font-medium shadow-sm">Função dos Rins (Taxa de filtração em 65 mL/min)</span>
+                                <span class="bg-blue-50 text-blue-800 px-4 py-2 rounded-lg border border-blue-200 font-medium shadow-sm">Potássio e Magnésio</span>
+                            </div>
+                        </div>
+                        <div class="bg-red-50 p-6 rounded-xl border border-red-200">
+                            <h3 class="font-bold text-red-800 mb-3 flex items-center text-xl"><i class="fa-solid fa-triangle-exclamation mr-3 text-red-600"></i>Decisão Médica Integrada</h3>
+                            <p class="text-red-900 text-lg">Razão Normalizada Internacional manteve-se elevada em <span class="font-black text-red-700 text-2xl mx-1">2,6</span>.</p>
+                            <p class="text-base text-red-800 mt-4 leading-relaxed bg-white/60 p-4 rounded-lg border border-red-100"><i class="fa-solid fa-ban text-red-600 mr-2"></i> <strong>Conduta Multidisciplinar:</strong> A Cirurgia Geral deu <span class="font-bold text-red-900">alta formal da especialidade</span>. O elevado risco hemorrágico levou a equipe a recusar definitivamente a drenagem de alívio do líquido abdominal.</p>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "10. Plano de Cuidado e Desfecho",
+                content: `
+                    <ul class="space-y-5 list-disc pl-6 marker:text-teal-500">
+                        <li><strong>Plano de Cuidado:</strong> Vigilância diária do peso devido à progressão do inchaço. Consolidou-se na prescrição médica a <strong class="text-teal-700">restrição hídrica severa obrigatória (máximo de 1 litro de líquidos por dia)</strong>.</li>
+                        <li><strong>Desafio Clínico e Limitação Terapêutica:</strong> Em 24 de abril, face à dificuldade extrema de acesso na veia e ao aparecimento de múltiplos hematomas nos braços, <strong class="text-red-600">o paciente recusou formalmente novas punções venosas</strong>. A equipe respeitou sua autonomia e ajustou a terapêutica (como a dipirona e o omeprazol) exclusivamente para a via oral.</li>
+                        <li><strong>Orientações e Conciliação para Alta:</strong>
+                            <div class="mt-4 bg-gray-50 p-6 rounded-xl border border-gray-200 shadow-sm">
+                                <ul class="list-[square] ml-5 text-gray-700 space-y-3 text-lg">
+                                    <li>Encaminhamento para as especialidades de Hepatologia e Oncologia.</li>
+                                    <li>Educação em saúde estruturada sobre a restrição de água e uso seguro de medicamentos.</li>
+                                    <li>Reconhecimento imediato de sinais de alerta para hemorragia digestiva.</li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                `
+            }
+        ];
+
+        let currentSlideIndex = 0;
+
+        function renderSlide() {
+            const slide = slides[currentSlideIndex];
+            
+            // Fade out
+            const contentDiv = document.getElementById('slide-content');
+            contentDiv.style.opacity = 0;
+            
+            setTimeout(() => {
+                // Update content
+                document.getElementById('slide-title').innerText = slide.title;
+                contentDiv.innerHTML = slide.content;
+                document.getElementById('slide-counter').innerText = currentSlideIndex + 1;
+                
+                // Update Progress Bar
+                const progressPercentage = ((currentSlideIndex + 1) / slides.length) * 100;
+                document.getElementById('slide-progress').style.width = `${progressPercentage}%`;
+                
+                // Fade in
+                contentDiv.style.opacity = 1;
+            }, 150);
+        }
+
+        function nextSlide() {
+            if (currentSlideIndex < slides.length - 1) {
+                currentSlideIndex++;
+                renderSlide();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                renderSlide();
+            }
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextSlide();
+                // Prevent default scrolling for spacebar
+                if (e.key === ' ') e.preventDefault();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+
+        // Initialize
+        window.onload = () => {
+            renderSlide();
+        };
+    </script>
+</body>
+</html>
